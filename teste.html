@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Minha Primeira Página</title>
+    <style>
+        body {
+            font-family: verdana, sans-serif;/* Fonte simples e legível */
+            font-size: 18px; /* Tamanho do texto do corpo */
+            text-align: center; /* Centraliza todo o conteúdo */
+            margin: 40px;/* Espaçamento externo ao redor da página */
+            background-color: #1e293b; /* Cor de fundo suave */
+            color: white; /* Cor do texto para contraste com o fundo escuro */
+            background: linear-gradient(to bottom, #0f172a, #1e3a5f); /* Gradiente de fundo para um visual mais interessante */
+            color: white; /* Cor do texto para contraste com o fundo escuro */
+        }
+        h1 {
+            font-size: 60px; /* tamanho do título */
+            color: #4ea1ff; /* cor escura para contraste */
+            text-shadow: 0px 0px 15px #4ea1ff; /* sombra para dar profundidade ao título */
+        }
+        h2 {
+            font-size: 36px; /* tamanho do subtítulo */
+            color: #cbd5e1; /* cor escura para contraste */
+            text-shadow: 0px 0px 10px #cbd5e1; /* sombra para dar profundidade ao subtítulo */
+        }
+    p {
+        font-size: 24px; /* Tamanho do texto do parágrafo */
+        max-width: 900px; /* limita a largura do texto */
+        margin: 20px auto; /* centraliza o parágrafo e adiciona espaçamento */
+        line-height: 1.8; /* aumenta o espaçamento entre linhas para melhor leitura */
+    }
+    img {
+        display: block; /* torna a imagem um bloco para centralizá-la */
+        margin: 20px auto; /* centraliza com margem automática */
+        width: 500px; /* largura da imagem */
+        border: 2px solid #ccc; /* borda leve para destacar a imagem */
+        border-radius: 20px; /* bordas arredondadas para deixar a imagem mais suave */
+        box-shadow: 0px 0px 20px gray; /* sombra para dar profundidade à imagem */
+        transition: transform 0.3s ease; /* animação suave para o efeito de hover */
+    }
+
+        img:hover{
+            transform: scale(1.1);
+        }
+    
+    ul {
+        list-style-type: none; /* remove os marcadores padrão da lista */
+        padding: 0;
+    }
+    ul li {
+        font-size: 20px; /* Tamanho do texto dos itens da lista */
+        margin: 10px auto; /* Espaçamento entre os itens da lista */
+        color: #555; /* Cor dos itens da lista */
+        background-color: white;
+        width: 250px;
+        padding: 10px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px lightgray;
+    }
+
+    li:hover {
+      transform: scale(1.05);
+      transition: transform 0.3s ease;
+    }
+     @keyframes shine {
+    0% { 
+      box-shadow: 0 0 5px rgba(220, 53, 69, 0.5);
+    }
+    50% { 
+      box-shadow: 0 0 20px rgba(220, 53, 69, 0.8), 0 0 30px rgba(220, 53, 69, 0.6);
+    }
+    100% { 
+      box-shadow: 0 0 5px rgba(220, 53, 69, 0.5);
+    }
+  }
+
+  .btn-perigo-canto {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1000;
+    padding: 20px 30px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 24px;
+    font-weight: bold;
+    animation: shine 2s infinite;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .btn-perigo-canto:hover {
+    background-color: #c82333;
+    transform: scale(1.1);
+  }
+
+  .btn-perigo-canto:active {
+    transform: scale(0.95);
+  }
+    </style>
+</head>
+<body>
+    <h1>Matheus Serafim</h1>
+    <h2>Fã de Fórmula 1 e Mortal Kombat</h2>
+    <p>Eu gosto de jogar video games, principalmente Fórmula 1 e Mortal Kombat. Além disso, eu gosto de fazer churrasco e de contar piadas ruins.</p>
+<img src="https://cdn-9.motorsport.com/images/amp/254B8MM0/s1000/red-bull-racing-2022-f1-car-1.webp" alt="F1 Car">
+<ul>
+    <li>Macarrão alho e óleo</li>
+    <li>Churrasco</li>
+    <li>Torta de Limão</li>
+</ul>
+<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1" target="_blank" class="btn-perigo-canto">
+  ⚠️ Perigo
+</a>
+</body>
+</html>
